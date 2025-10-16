@@ -1,0 +1,765 @@
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    width: 100%;
+    height: 100%;
+}
+.navbar {
+    height: 50px;
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+    top: 20px;
+    left: 500px;
+    transition: 0.3s;
+    padding-top: 0px;
+    margin-left: 550px;
+}
+.header {
+    height: 70px;
+    display: flex;
+    width: 100%;
+    transition: all 0.5s;
+    position: fixed;
+    z-index: 1;
+    top: 0.1px;
+}
+.header-scrolled {
+    box-shadow: 0 0 20px 1px grey;
+    background-color: #fff;
+}
+.navbar a {
+    text-decoration: none;
+    color: #e9b172;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 3px 7px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.navbar a::after {
+    content: " ";
+    width: 3%;
+    height: 2px;
+    background-color: #e9b172;
+    top: 25px;
+    margin: -2px 20px 0px -50px;
+    position: absolute;
+    transform: scaleX(0);
+    transition: transform .5s;
+}
+.navbar a:hover::after {
+    transform: scaleX(1);
+}
+.navbar a h5 {
+    text-decoration: none;
+    color: #e9b172;
+    font-size: 18px;
+    font-weight: 500;
+    position: absolute;
+    margin: -2px 20px 20px -55px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 3px 7px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.navbar a h5::after {
+    content: " ";
+    width: 75%;
+    height: 2px;
+    background-color: #e9b172;
+    top: 25px;
+    margin: 0px 20px 0px -45px;
+    position: absolute;
+    transform: scaleX(1);
+    transition: transform .5s;
+}
+.navbar h3 a {
+    text-decoration: none;
+    color: #e9b172;
+    font-size: 20px;
+    font-weight: 500;
+    position: absolute;
+    margin: -25px 20px 20px 260px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 3px 30px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.navbar h3 a:hover {
+    border: 1px solid #e9b172;
+    border-radius: 20vh;
+    box-shadow: 0 0 10px 1px grey;
+}
+.navbar h3 a::after {
+    content: " ";
+    height: 2px;
+    background-color: #fff;
+    top: 25px;
+    margin: -2px 20px 0px -80px;
+    position: absolute;
+    transform: scaleX(1);
+    transition: transform .5s;
+}
+.navbar .closebtn {
+    display: none;
+}
+nav button {
+    display: none;
+}
+#shop {
+    opacity: 0;
+}
+.logo {
+    width: 70px;
+    margin: 1px 20px 20px 90px;
+    position: absolute;
+    cursor: pointer;
+    position: fixed;
+    z-index: 1;
+    top: 1px;
+}
+button {
+    margin-left: 270px;
+    margin-top: 20px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    width: 20px;
+    border: none;
+    background: transparent;
+    color: #c48b4b;
+    cursor: pointer;
+}
+.search-container {
+    position: relative;
+    width: 350px;
+    position: fixed;
+    z-index: 1;
+    top: 2px;
+}
+input[type="text"] {
+    width: 130%;
+    height: 35px;
+    padding: 15px;
+    border: 2px solid #e9b172;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #e9b172;
+    font-size: 15px;
+    position: absolute;
+    margin: 10px 20px 20px 400px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+input[type="text"]::placeholder {
+    color: #e9b172;
+    opacity: 0.7;
+}
+input[type="text"]:focus {
+    background-color: rgba(233, 177, 114, 0.1);
+    box-shadow: 0 0 10px #e9b172;
+}
+.button {
+    position: absolute;
+    right: -500px;
+    top: -5px;
+    bottom: 5px;
+    background-color: #e9b172;
+    border: none;
+    padding: 12px;
+    width: 12%;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 15px;
+    color: #111;
+    transition: 0.3s;
+}
+.button i {
+    margin: -7px 20px 20px -7px;
+    position: absolute;
+}
+.button:hover {
+    background-color: #d8a05e;
+}
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+.hero-img {
+    width: 100%;
+    margin: -800px 20px 20px 40px;
+    border-radius: 50vh;
+    background-color: #000;
+    animation: slideRight 1s;
+}
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+#hero-section {
+    height: 800px;
+    position: absolute;
+    margin-top: 30px;
+}
+.text h1 {
+    font-size: 100px;
+    position: absolute;
+    font-weight: 200;
+    color: #e9b172;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: -600px 20px 20px 600px;
+    width: 140%;
+    animation: fadeDown 1s ease-in-out;
+}
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.div {
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+    transform: rotate(40deg);
+    position: absolute;
+    border-bottom-right-radius: 20vh;
+    margin: -300px 20px 20px 1000px;
+    background-color: #e9b172;
+    animation: fadeDown2 1s ease-in-out;
+}
+@keyframes fadeDown2 {
+    from {
+        opacity: 0;
+        transform: rotate(40deg);
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: rotate(40deg);
+        transform: translateY(40);
+    }
+}
+.div img {
+    transform: rotate(680deg);
+}
+#hero-section button {
+    width: 200px;
+    height: 40px;
+    margin: -300px 20px 20px 600px;
+    background-color: #e9b172;
+    color: #55412b;
+    font-size: 20px;
+    font-family: cursive;
+    position: absolute;
+    border-radius: 3vh;
+}
+#hero-section button:hover {
+    background-color: #cc8d45;
+    box-shadow: 0 0 20px 1px #cc8d45;
+}
+#product-box {
+    height: 1600px;
+    margin: 900px 20px 20px 0px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+#product-box .pro {
+    width: 100%;
+    flex-wrap: wrap;
+    display: flex;
+    margin: 0px 20px 20px 50px;
+}
+#product-box .box {
+    width: 30%;
+    height: 400px;
+    margin: 100px 20px 20px 20px;
+    box-shadow: 0 0 10px 1px grey;
+    position: relative;
+    border-radius: 1vh;
+    transition: 0.2s;
+}
+#product-box .box:hover {
+    box-shadow: 0 0 20px 1px grey;
+    width: 31%;
+    border-radius: 0;
+    height: 401px;
+}
+#product-box .boxs {
+    width: 90%;
+    height: 300px;
+    margin: 20px;
+    background: #a1a1a1;
+    animation: scro linear;
+    animation-timeline: view();
+    animation-range: entry 0%;
+}
+#product-box h1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 20px 20px 20px 500px;
+    color: #5a5454;
+    font-size: 45px;
+}
+#product-box span {
+    margin: 100px 20px 20px 190px;
+    font-size: 22px;
+    color: #696767;
+    position: absolute;
+}
+#product-box .boxs p {
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 500;
+    color: #000;
+}
+.boxs h6 i {
+    color: goldenrod;
+    font-size: 15px;
+    margin-top: 5px;
+}
+#product-box .boxs h3 a i {
+    transition: 0.5s ease-in-out;
+}
+#product-box .boxs:hover h3 a i {
+    border: 2px solid #e9b172;
+    padding: 7px 40px;
+    margin: 0px 20px 20px -65px;
+}
+.boxs h3 a {
+    text-decoration: none;
+    color: #e9b172;
+    font-size: 25px;
+    font-weight: 500;
+    position: absolute;
+    margin: -15px 20px 20px 300px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 3px 30px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+@keyframes scro {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+#footer {
+    width: 100%;
+    height: 300px;
+    background: #524f4b;
+    margin: 200px 20px 20px 0px;
+    display: flex;
+    align-items: center;
+    line-height: 30px;
+}
+#footer li {
+    font-size: 20px;
+    margin: 0px 0px 0px 200px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#footer li a {
+    color: #cdc9c9;
+}
+#footer li a:hover {
+    text-decoration: underline;
+}
+#footer ul h1 {
+    margin: -30px 0px 0px 200px;
+    color: #cdc9c9;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    position: absolute;
+}
+#footer .icon {
+    margin-left: 200px;
+}
+#footer .icon i {
+    padding: 20px 5px;
+    color: #cdc9c9;
+    font-size: 35px;
+}
+/* Hero Section */
+.about-hero {
+  text-align: center;
+  padding: 50px;
+  background: #fff8f2;
+  margin: 90px 0px 0px 0px ;
+}
+.about-hero h1 {
+  font-size: 4rem;
+  color: #d19a5b;
+}
+.about-hero p {
+  font-size: 1.6rem;
+  color: #555;
+}
+
+/* About Content */
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+  gap: 40px;
+  animation: slideRight 1s;
+}
+.about-text {
+  flex: 1;
+}
+.about-text h2 {
+  font-size: 3rem;
+  color: #d19a5b;
+  margin-top: -300px;
+}
+.about-text p {
+  font-size: 1.3rem;
+  color: #444;
+  margin: 15px 0;
+}
+.about-img {
+  flex: 1;
+}
+.about-img img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Team Section */
+.team {
+  text-align: center;
+  padding: 50px;
+  background: #fff8f2;
+}
+.team h2 {
+  font-size: 2.5rem;
+  color: #d19a5b;
+  margin-bottom: 30px;
+}
+.team-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px);
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.card h3 {
+  margin: 10px 0;
+  color: #d19a5b;
+}
+.card p {
+  color: #555;
+}
+
+/* Footer */
+footer {
+  background: #d19a5b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin:-20px 0px 0px 0px ;
+}
+ 
+
+/* Shop Hero Section */
+.shop-hero {
+  text-align: center;
+  padding: 200px;
+  margin-top: 100px;
+  /* position: absolute; */
+  width: 100%;
+  background: #fff8f2;
+  background-image: url(ban4.png);
+  background-size: cover;
+}
+.shop-hero h1 {
+  font-size: 3rem;
+  color: #d19a5b;
+}
+.shop-hero p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+    .features {
+      text-align: center;
+      padding: 60px 20px;
+      margin-top:50px ;
+      background: #fdfdfd;
+  
+    }
+
+    .features h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+      animation: fadeInDown 1.2s ease-in-out;
+    }
+
+    .features p {
+      font-size: 18px;
+      color: #666;
+      margin-bottom: 40px;
+      animation: fadeIn 1.8s ease-in-out;
+    }
+
+    .feature-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      justify-content: center;
+      padding: 0 60px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 30px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: zoomIn 1.5s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .card i {
+      font-size: 40px;
+      color: #E09C46;
+      margin-bottom: 15px;
+      display: block;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #555;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from { transform: translateY(-40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.7); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+
+@media (max-width: 600px) {
+    .navbar {
+        height: 25%;
+        width: 0;
+        position: fixed;
+        z-index: 1;
+        top: 0;
+        left: 0;
+        overflow-x: hidden;
+        transition: 0.3s;
+        padding-top: 0px;
+        box-shadow: 0 0 20px 1px grey;
+        margin-left: 200px;
+        background-color: #fff;
+    }
+    .navbar a {
+        text-decoration: none;
+        color: #e9b172;
+        font-size: 15px;
+        font-weight: 600;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 5px 20px;
+        display: block;
+        transition: 0.2s;
+        cursor: pointer;
+    }
+    .navbar .closebtn {
+        display: flex;
+    }
+    nav button {
+        display: flex;
+    }
+    #shop {
+        display: flex;
+        opacity: 100%;
+    }
+    .logo {
+        width: 50px;
+        margin: 10px;
+        position: absolute;
+        cursor: pointer;
+    }
+    button {
+        margin-left: 270px;
+        margin-top: 20px;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 600;
+        width: 20px;
+        border: none;
+        background: transparent;
+        color: #c48b4b;
+        cursor: pointer;
+    }
+    .search-container {
+        position: relative;
+        width: 350px;
+    }
+    input[type="text"] {
+        width: 50%;
+        padding: 5px;
+        border: 2px solid #e9b172;
+        border-radius: 30px;
+        background-color: transparent;
+        color: #e9b172;
+        font-size: 10px;
+        position: absolute;
+        margin: 20px 20px 20px 70px;
+        outline: none;
+        transition: all 0.3s ease;
+    }
+    input[type="text"]::placeholder {
+        color: #e9b172;
+        opacity: 0.7;
+    }
+    input[type="text"]:focus {
+        background-color: rgba(233, 177, 114, 0.1);
+        box-shadow: 0 0 10px #e9b172;
+    }
+    .button {
+        position: absolute;
+        right: 110px;
+        top: 5px;
+        bottom: 5px;
+        background-color: #e9b172;
+        border: none;
+        padding: 8px;
+        width: 10%;
+        border-radius: 20px;
+        cursor: pointer;
+        font-size: 12px;
+        color: #111;
+        transition: 0.3s;
+    }
+    .button i {
+        margin: -7px 20px 20px -7px;
+        position: absolute;
+    }
+    .button:hover {
+        background-color: #d8a05e;
+    }
+    a {
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 15px;
+        cursor: pointer;
+        color: #e9b172;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .hero-img {
+        width: 40%;
+        margin: 80px 20px 20px 20px;
+        border-radius: 50vh;
+    }
+    #hero-section {
+        overflow: hidden;
+        height: 500px;
+        position: absolute;
+        margin-top: 30px;
+    }
+    #hero-section h1 {
+        font-size: 35px;
+        font-weight: 200;
+        color: #e9b172;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        margin: -200px 20px 20px 170px;
+    }
+    .div {
+        width: 200px;
+        height: 200px;
+        transform: rotate(50deg);
+        position: absolute;
+        background-color: #e9b172;
+    }
+    .div img {
+        transform: rotate(680deg);
+    }
+    #hero-section button {
+        width: 150px;
+        height: 30px;
+        margin: 0px 20px 20px 180px;
+        background-color: #e9b172;
+        color: #55412b;
+        font-family: cursive;
+        position: absolute;
+        border-radius: 2vh;
+    }
+    #hero-section button:hover {
+        background-color: #cc8d45;
+        box-shadow: 0 0 20px 1px #cc8d45;
+    }
+    #blur {
+        width: 30%;
+        height: 60px;
+        margin: 40px 20px 20px 0px;
+        border: 1px solid black;
+        background-color: #fff;
+        filter: blur(60px);
+    }
+    #product-box {
+        display: flex;
+    }
+    #product-box .box {
+        width: 40%;
+        height: 200px;
+        margin: 450px 20px 20px 20px;
+        border: 1px solid grey;
+        position: absolute;
+    }
+}
